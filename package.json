@@ -1,0 +1,29 @@
+{
+  "name": "zero-fee-blockchain-research",
+  "version": "1.0.0",
+  "description": "research into whether instant, zero-fee blockchain transfers are possible, with a gasless relay and a batched settlement pool as working, tested implementations",
+  "main": "index.js",
+  "scripts": {
+    "compile": "hardhat compile",
+    "test": "hardhat test"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/austintsow/zero-fee-blockchain-research.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/austintsow/zero-fee-blockchain-research/issues"
+  },
+  "homepage": "https://github.com/austintsow/zero-fee-blockchain-research#readme",
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^5.0.0",
+    "hardhat": "^2.29.0"
+  },
+  "dependencies": {
+    "@openzeppelin/contracts": "^5.6.1"
+  }
+}
